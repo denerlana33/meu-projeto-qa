@@ -1,0 +1,14 @@
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\bin\Debug\net8.0\TesteProjeto1.exe
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\bin\Debug\net8.0\TesteProjeto1.deps.json
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\bin\Debug\net8.0\TesteProjeto1.runtimeconfig.json
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\bin\Debug\net8.0\TesteProjeto1.dll
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\bin\Debug\net8.0\TesteProjeto1.pdb
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.AssemblyInfoInputs.cache
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.AssemblyInfo.cs
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.csproj.CoreCompileInputs.cache
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.dll
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\refint\TesteProjeto1.dll
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.pdb
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\TesteProjeto1.genruntimeconfig.cache
+C:\Users\Dener\source\repos\TesteProjeto1\TesteProjeto1\obj\Debug\net8.0\ref\TesteProjeto1.dll
